@@ -1,4 +1,4 @@
-# WristSense Pro — Scalable Cloud IoT Analytics for Wearable Stress Detection
+# WristSense Pro: A Scalable Cloud IoT Analytics for Wearable Stress Detection
 
 This project was built for HealthCare Innovations Ltd.'s fictional
 partner VitalEdge Health Technologies. It explores how far you can push a wrist-worn
