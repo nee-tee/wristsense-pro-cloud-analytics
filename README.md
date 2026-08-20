@@ -1,15 +1,14 @@
 # WristSense Pro — Scalable Cloud IoT Analytics for Wearable Stress Detection
 
-Hey — welcome! This is a project I built for HealthCare Innovations Ltd.'s fictional
-partner **VitalEdge Health Technologies**, exploring how far you can push a wrist-worn
+This project was built for HealthCare Innovations Ltd.'s fictional
+partner VitalEdge Health Technologies. It explores how far you can push a wrist-worn
 wearable to reliably flag stress in real time, using Azure as the backbone for
 ingestion, processing and machine learning.
 
 ## What this is, in plain terms
 
-Millions of people now wear a smartwatch or fitness band every day. Those devices are
-quietly measuring things like heart rhythm, skin sweat response, and movement —
-signals that, together, say a lot about how stressed someone is. The hard part isn't
+Millions of people now wear a smartwatch or fitness band every day. These devices
+quietly measure things like heart rhythm, skin sweat response, and movement to determine how stressed someone is. Most times, the hard part isn't
 collecting that data. It's handling *a lot* of it, reliably, securely, and turning it
 into something a business can actually act on.
 
